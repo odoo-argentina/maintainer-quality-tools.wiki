@@ -75,3 +75,5 @@ function call but the inferred function returns nothing but None.`
 
 ## Odoolint Rule:
 * `EO001 print statement used: Used when there is a call to print`
+
+BAD CHANGE

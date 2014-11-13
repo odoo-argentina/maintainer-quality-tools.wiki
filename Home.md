@@ -1,5 +1,36 @@
 Welcome to the maintainer-quality-tools wiki!
+
 [OCA Repo health board](https://github.com/OCA/maintainer-quality-tools/pull/48)
+
+# Procedure for adding new rules (proposal):
+We created an organization called oca-travis[2] with this org,
+pro-active fixes to repos can be done without affecting ongoing projects
+on oca before merging the new changes to the rules.
+
+1. Before adding new rules, make sure a majority of projects are green
+(see the controlboard
+https://github.com/OCA/maintainer-quality-tools/pull/48). If they
+aren't, an effort should be done to get these tests to work with the
+current rules.
+2. Make sure the community is informed about the new rules. I am talking
+an email not an obscure PR or Issue that only the most hardcore
+reviewers will see.
+3. Make a PR
+4. Accept PR with 3 people, do not merge yet.
+5. Give a deadline before the new changes take effect, so that repos can
+be ready
+6. The ones proposing a new rule, _must_ participate in fixing the
+errors _pro-actively_(ie. code sprint), a script to fork all repos in
+the org oca-travis and test them using a the MQT from PRs should not be
+very complicated to write.
+7. Close to the deadline, audit the repos on oca-travis and see if the
+deadline should be extended.
+8. Remind the community
+9. Merge PR on MQT and pylint fixes from oca-travis
+10. Update the wiki to document these new rules.
+
+At this point if the community complains, point to the emails and show
+that procedure was followed.
 
 # Travis style rules
 

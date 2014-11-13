@@ -3,7 +3,7 @@ Welcome to the maintainer-quality-tools wiki!
 [OCA Repo health board](https://github.com/OCA/maintainer-quality-tools/pull/48)
 
 # Procedure for adding new rules (proposal):
-We created an organization called oca-travis[2] with this org,
+We created an organization called https://github.com/orgs/oca-travis with this org,
 pro-active fixes to repos can be done without affecting ongoing projects
 on oca before merging the new changes to the rules.
 

@@ -3,6 +3,8 @@ Welcome to the maintainer-quality-tools wiki!
 [OCA Repo health board](https://github.com/OCA/maintainer-quality-tools/pull/48)
 
 # Procedure for adding new rules (proposal):
+
+**Option 1**
 We created an organization called https://github.com/orgs/oca-travis with this org,
 pro-active fixes to repos can be done without affecting ongoing projects
 on oca before merging the new changes to the rules.
@@ -31,6 +33,10 @@ deadline should be extended.
 
 At this point if the community complains, point to the emails and show
 that procedure was followed.
+
+**Option 2**
+
+Assuming we have one test branch for each test level, we should not add new tests in a branch. We should create a new test level (= branch). Each project would then climb the test ladder at their own pace. It would be easier for new projects to join and start at the bottom of the ladder with less strictly tests. It would also allow anyone to easily measure the quality of a project code.
 
 # Travis style rules
 

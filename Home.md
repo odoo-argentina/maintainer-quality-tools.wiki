@@ -5,6 +5,7 @@ Welcome to the maintainer-quality-tools wiki!
 # Procedure for adding new rules (proposal):
 
 **Option 1**
+
 We created an organization called https://github.com/orgs/oca-travis with this org,
 pro-active fixes to repos can be done without affecting ongoing projects
 on oca before merging the new changes to the rules.

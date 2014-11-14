@@ -74,8 +74,6 @@ directory is detected.`
 * `W0404 reimported: Used when a module is reimported multiple times.`
 * `W0621 redefined-outer-name: Used when a variable's name hide a name
 defined in the outer scope.`
-* `W0622 redefined-builtin: Used when a variable or function override a
-built-in.`
 * `W1111 assignment-from-none: Used when an assignment is done on a
 function call but the inferred function returns nothing but None.`
 * `I0013 file-ignored: Used to inform that the file will not be checked`
